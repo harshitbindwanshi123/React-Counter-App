@@ -1,0 +1,83 @@
+/* Container styling */
+.container {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 500px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Counter number */
+.count {
+  font-size: 2.5rem;
+  margin: 20px 0;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Buttons group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* buttons wrap on small screens */
+  gap: 15px;
+}
+
+/* Common button style */
+.btn {
+  flex: 1 1 120px; /* responsive size */
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  color: white;
+  min-width: 100px;
+}
+
+/* Button colors */
+.increment {
+  background-color: #28a745;
+}
+
+.increment:hover {
+  background-color: #218838;
+}
+
+.decrement {
+  background-color: #dc3545;
+}
+
+.decrement:hover {
+  background-color: #c82333;
+}
+
+.reset {
+  background-color: #007bff;
+}
+
+.reset:hover {
+  background-color: #0056b3;
+}
+
+/* 📱 Mobile responsive */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .count {
+    font-size: 2rem;
+  }
+
+  .btn {
+    flex: 1 1 100%;
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
